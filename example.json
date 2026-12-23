@@ -1,0 +1,11 @@
+{
+  "source": "活动态.opju",
+  "output_dir": "成果",
+  "groups": [["Cu", "Au", "Ag"], ["Sn", "Pb", "Zn", "Hg"], ["As", "Sb", "Te", "U", "W"], ["Cr", "Ni"]],
+  "fill_boundaries": {"TP1": [0, 3, 7, 20, 34], "TP2": [0, 4, 8, 23, 38]},
+  "boundary_coordinates": "ordinal",
+  "reference": "参考图片.jpg",
+  "symbol": {"shape": "filled_circle", "size_pt": 6, "color": "match_line"},
+  "outputs": ["opju", "emf", "cdr"],
+  "cdr_layout": {"rows": 4, "columns": 2, "left": "TP1", "right": "TP2", "preserve_aspect_ratio": true}
+}
